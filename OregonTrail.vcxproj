@@ -131,6 +131,7 @@
     <ClInclude Include="libs\raylib\include\raylib.h" />
     <ClInclude Include="libs\raylib\include\raymath.h" />
     <ClInclude Include="libs\raylib\include\rlgl.h" />
+    <ClInclude Include="source\Player.hpp" />
   </ItemGroup>
   <ItemGroup>
     <Library Include="libs\raylib\lib\raylib.lib" />
@@ -138,6 +139,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="source\Main.cpp" />
+    <ClCompile Include="source\Player.cpp" />
   </ItemGroup>
   <ItemGroup>
     <Image Include="assets\dog.png" />
