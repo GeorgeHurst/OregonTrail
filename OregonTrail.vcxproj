@@ -139,6 +139,9 @@
   <ItemGroup>
     <ClCompile Include="source\Main.cpp" />
   </ItemGroup>
+  <ItemGroup>
+    <Image Include="assets\dog.png" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
